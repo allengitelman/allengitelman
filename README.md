@@ -16,9 +16,9 @@ My work starts with a user problem, turns it into a usable workflow, and improve
 | **Procurement research & Pharmacy Copilot** | Product matching, price comparison, cart optimization, and a sample-data pharmacy purchasing demo. | [Summary](projects/procurement-tools.md) |
 | **Slide Picks (HoopsEdge)** | Multi-sport boards, simulation-based pricing, parlay research and result tracking. | [Summary](projects/slide-picks.md) |
 | **Fight Vision & StrIQ** | Separate experiments in pose analysis, film review and AI-assisted striking feedback. | [Summary](projects/fight-analysis.md) |
-| **Multiverse Markets** | Fictional market indexes and source-linked headline simulations. | [Summary](projects/multiverse-markets.md) |
 | **Spacebar Defender** | Browser arcade game with aiming, shooting, score and lives. | [Summary](projects/spacebar-defender.md) |
 | **Inventory & procurement experiments** | Earlier photo-inventory, pharmacy research, and supplier-comparison prototypes. | [Summary](projects/inventory-experiments.md) |
+| **Multiverse Markets** | Fictional market indexes and source-linked headline simulations. | [Summary](projects/multiverse-markets.md) |
 | **Personal workflow tools** | Project command centers, outreach organization, and a collection checklist. | [Summary](projects/personal-tools.md) |
 
 ## How I work
