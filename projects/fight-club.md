@@ -1,4 +1,4 @@
-# Earned — Fight Club
+# Fight Club
 
 **A browser-based 3D striking-game prototype.**
 

@@ -11,7 +11,7 @@ My work starts with a user problem, turns it into a usable workflow, and improve
 | **ProcureMate** | Camera-assisted inventory and procurement workflows, with human review for uncertain results. | [Summary](projects/procuremate.md) · [Organization repository](https://github.com/ProcureMateLLC/procuremate) |
 | **Decision MMA** | MMA picks, shareable fight cards, parlays, and live scorecards. | [Summary](projects/decision-mma.md) · [Website](https://decisionmma.com) · [Repository](https://github.com/allengitelman/decision-mma) |
 | **Mem** | Private voice-first memory archive, with source-preserving conversation import and discovery work. | [Summary](projects/mem.md) |
-| **Earned — Fight Club** | A browser-based 3D striking prototype with training-video review experiments. | [Summary](projects/fight-club.md) |
+| **Fight Club** | A browser-based 3D striking prototype with training-video review experiments. | [Summary](projects/fight-club.md) |
 | **Pizza Poker Night** | Home-game standings, game results, and separate pizza spending in Slice of the Pot. | [Summary](projects/pizza-poker-night.md) · [Demo](https://slice-of-the-pot.allengitelman.chatgpt.site) |
 | **Procurement research & Pharmacy Copilot** | Product matching, price comparison, cart optimization, and a sample-data pharmacy purchasing demo. | [Summary](projects/procurement-tools.md) |
 | **Slide Picks (HoopsEdge)** | Multi-sport boards, simulation-based pricing, parlay research and result tracking. | [Summary](projects/slide-picks.md) |
