@@ -14,8 +14,6 @@ My work starts with a user problem, turns it into a usable workflow, and improve
 | **Earned — Fight Club** | A browser-based 3D striking prototype with training-video review experiments. | [Summary](projects/fight-club.md) |
 | **Pizza Poker Night** | Home-game standings, game results, and separate pizza spending in Slice of the Pot. | [Summary](projects/pizza-poker-night.md) · [Demo](https://slice-of-the-pot.allengitelman.chatgpt.site) |
 | **Procurement research & Pharmacy Copilot** | Product matching, price comparison, cart optimization, and a sample-data pharmacy purchasing demo. | [Summary](projects/procurement-tools.md) |
-
-
 | **Slide Picks (HoopsEdge)** | Multi-sport boards, simulation-based pricing, parlay research and result tracking. | [Summary](projects/slide-picks.md) |
 | **Fight Vision & StrIQ** | Separate experiments in pose analysis, film review and AI-assisted striking feedback. | [Summary](projects/fight-analysis.md) |
 | **Multiverse Markets** | Fictional market indexes and source-linked headline simulations. | [Summary](projects/multiverse-markets.md) |
