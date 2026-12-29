@@ -1,11 +1,17 @@
 # Multiverse Markets
 
-**A fictional market simulator inspired by comic-book worlds.**
+**A fictional market dashboard inspired by comic-book worlds.**
 
-The project models hypothetical companies, capitalization-weighted indexes, and simulated price movements across separate Marvel and DC continuities. A headline-processing workflow links simulated reports to real news sources and applies deterministic event rules.
+[Open the dashboard](https://multiverse-markets.allengitelman.chatgpt.site)
 
-It explores dashboard design, data modeling, index math, and transparent simulation rules.
+The project models hypothetical companies, capitalization-weighted indexes, and simulated price movements across separate Marvel and DC continuities. An original finance-style interface includes a large chart, universe navigation, company details, search, sector filters and source-linked news.
 
-**Technology:** Python, browser dashboard, GitHub Actions, headline classification rules.
+The historical view begins in January 1999 to capture the final dot-com run-up and subsequent crash. The first backfill contains 335 complete monthly steps through November 2026, using real FRED economic observations and seven curated, sourced events. All company prices and sector/event effects are explicitly fictional scenario assumptions. The replay uses current company composition and revised data retrospectively; it is not observed stock history, a causal estimate, or a point-in-time backtest.
 
-**Status:** Private prototype. All prices, capitalizations and listings are fictional. Headline classification is heuristic. A refresh workflow succeeded on December 27, 2026, but the next four runs failed. No GitHub Pages site or configured homepage was found, so a live public dashboard is not verified. Historical backfill is not implemented in the documented version; a COVID-era extension has been requested and remains separate work. This is not an investment product or an official Marvel/DC project. Original source and third-party assets remain private.
+Ongoing news collection uses official public feeds on the hosted site, with a three-hour refresh schedule and file-backed snapshots. The separate GitHub updater has bounded retries and an official-feed fallback for intermittent GDELT rate limits. Total source outages retain previous prices and expose an error rather than inventing fresh data.
+
+**Technology:** Python, JavaScript, source-linked economic data, GitHub Actions, hosted Worker and object storage.
+
+**Status:** Published dashboard. Desktop interactions and a 390-pixel phone layout were checked; hosted refresh and saved-data readback were verified. The recurring schedule is enabled; saving it is not proof that a future scheduled run has completed. The historical replay is a versioned snapshot and needs a new backfill/publication for later economic releases.
+
+All prices, capitalizations and listings are fictional. This is not an investment product or an official Marvel/DC project. Source code remains private. No private data or third-party character artwork is published in this showcase.
