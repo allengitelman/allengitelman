@@ -14,4 +14,4 @@ Ongoing news collection uses official public feeds on the hosted site, with a th
 
 **Status:** Published dashboard. Desktop interactions and a 390-pixel phone layout were checked; hosted refresh and saved-data readback were verified. The recurring schedule is enabled; saving it is not proof that a future scheduled run has completed. The historical replay is a versioned snapshot and needs a new backfill/publication for later economic releases.
 
-All prices, capitalizations and listings are fictional. This is not an investment product or an official Marvel/DC project. Source code remains private. No private data or third-party character artwork is published in this showcase.
+All prices, capitalizations and listings are fictional. This is not an investment product or an official Marvel/DC project. [Public source repository](https://github.com/allengitelman/Multiverse-Markets). No private data or third-party character artwork is published in this showcase.
